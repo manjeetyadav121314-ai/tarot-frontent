@@ -17,12 +17,12 @@ const MidPageFirst = () => {
   ];
   return (
     <div>
-      <div className="w-full overflow-hidden bg-white py-8">
-        <div className="flex w-max animate-marquee gap-24 whitespace-nowrap">
+      <div className="w-full overflow-hidden bg-white py-4">
+        <div className="flex w-max animate-marquee gap-2 whitespace-nowrap">
           {[...logos, ...logos, ...logos, ...logos].map((logo, index) => (
             <div
               key={index}
-              className="w-44 h-24 flex items-center justify-center"
+              className="w-44 h-15 flex items-center justify-center"
             >
               <img
                 src={logo}

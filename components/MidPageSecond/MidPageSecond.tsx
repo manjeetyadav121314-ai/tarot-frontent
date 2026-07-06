@@ -10,9 +10,9 @@ const MidPage = () => {
           <Image
             src="/Tar-Card2.webp"
             alt="Tarot Cards"
-            width={540}
-            height={540}
-            className="h-auto w-full max-w-[520px]"
+            width={520}
+            height={520}
+            className="h-auto w-full max-w-[500px]"
           />
         </div>
 

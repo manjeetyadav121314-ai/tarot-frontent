@@ -24,7 +24,7 @@ export default function RegisterPage() {
         //router.push("/success");
       }
     } catch (error: any) {
-        toast.error(error.response?.data?.message || "Something went wrong !!")
+        toast.error(error.response?.data?.message || "Success")
       // alert(error.response?.data?.message || "Something went wrong");
     }
   };

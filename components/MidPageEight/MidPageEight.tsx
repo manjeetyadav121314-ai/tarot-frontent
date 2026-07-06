@@ -14,23 +14,23 @@ const RevealSection = () => {
             alt="Tarot Card"
             width={500}
             height={500}
-            className="w-full max-w-[330px] md:max-w-[520px] h-auto"
+            className="w-[250px] md:w-[400px] h-auto object-contain mx-auto"
           />
         </div>
 
         <div className="order-2 w-full md:w-1/2">
-          <h2 className="font-serif text-[34px] leading-[42px] font-bold text-white md:text-[58px] md:leading-[65px]">
+          <h2 className="font-serif text-[29px] leading-[42px] font-bold text-white md:text-[40px] md:leading-[65px]">
             When the Cards Reveal
             <br />
             <span className="text-[#F3C95B]">What You Need Most...</span>
           </h2>
 
-          <p className="mt-6 text-[15px] leading-7 text-white">
+          <p className="mt-4 text-[15px] leading-6 text-white">
             Your answers become clearer. This Tarot Reading Experience helps you
             discover:
           </p>
 
-          <div className="mt-6 space-y-4">
+          <div className="mt-2 space-y-2">
             <div className="flex gap-3">
               <CheckCircle size={20} className="mt-1 shrink-0 text-[#D7B04A]" />
               <p className="text-white">
@@ -53,7 +53,7 @@ const RevealSection = () => {
             </div>
           </div>
 
-          <div className="mt-8 border-l-4 border-[#F3C95B] pl-4">
+          <div className="mt-5 border-l-4 border-[#F3C95B] pl-4">
             <p className="text-[#F3C95B] leading-7">
               The guidance you seek isn't hidden in the future. It's already
               within you—the cards simply help reveal it.

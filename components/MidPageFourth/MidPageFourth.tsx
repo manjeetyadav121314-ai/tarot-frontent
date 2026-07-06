@@ -14,10 +14,10 @@ const DiscoverSection = () => {
       <div className="mx-auto flex max-w-6xl flex-col items-center gap-10 md:flex-row md:gap-14">
         <div className="w-full md:w-1/2">
           <Image
-            src="/photo4.png"
+            src="/photo6.png"
             alt="Webinar"
             width={400}
-            height={370}
+            height={200}
             className="h-auto  rounded-lg object-cover"
           />
         </div>
