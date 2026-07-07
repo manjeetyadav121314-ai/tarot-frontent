@@ -21,6 +21,7 @@ export default function RegisterPage() {
      
 
       if (res.data.success) {
+         toast.success(res.data.message || "Registration successful");
         //router.push("/success");
       }
     } catch (error: any) {
